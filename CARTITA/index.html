@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carta de Amor</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap">
+
+</head>
+<body>
+  <!-- VIDEO DE FONDO -->
+  <video id="bgVideo" autoplay muted loop playsinline>
+    <source src="fondo1.mp4" type="video/mp4" />
+  </video>
+  <div id="overlay"></div>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <main class="card-wrap">
+    <section class="card">
+      <!-- Barra lateral del reproductor vertical (se adapta en móvil) -->
+      <aside class="player-vertical">
+        <div class="player-card">
+          <img src="FOTOS/album.jpg" alt="Album cover" class="cover" />
+          <div class="player-content">
+            <div class="song-info">
+              <i class='bx bxl-spotify'></i>
+              <div class="title">Say You Won't Let Go</div>
+              <div class="artist">James Arthur</div>
+            </div>
+            <audio id="audio" preload="metadata">
+              <source src="SayYouWontLetGo.mp3" type="audio/mpeg"/>
+              Tu navegador no soporta audio.
+            </audio>
+
+            <div class="buttons">
+              <button id="playPause" class="btn">⏵</button>
+              <button id="restart" class="btn">⟲</button>
+            </div>
+          </div>
+        </div>
+      </div>  
+      </aside>
+
+      <!-- Contenido tipo 'book' con páginas -->
+      <section class="book">
+        <!-- HEADER (título o pequeño decorado) -->
+        <header class="book-header">
+          <h1></h1>
+        </header>
+
+        <!-- CONTENEDOR DE PAGINAS (cada .page = 1 "pagina" del book) -->
+        <div id="pages">
+
+          <!-- PAGINA 1: Calendario Diciembre 2025 -->
+          <article class="page" data-index="0">
+            <div class="title-card">
+              <h1>13 Meses Juntos</h1>
+            </div>
+            <h5>🎵 Reproduce la musica como de fondo 🎵</h5>
+            <br>
+            <div class="calendar-wrap">
+              <div class="subt-ll">
+                <p>El tiempo cambia<br> muchas cosas,</p>
+                <p>menos lo que <br>siento por ti.</p>
+              </div>
+              <div class="calendar" id="calendar-12-2025"></div>
+            </div>
+
+            <!-- sticky pos-it (no editable) aparece al hacer click en el corazón del día 1 -->
+            <div id="sticky-note" class="sticky hidden">
+              <button class="close-sticky">✕</button>
+              <!-- EDITA AQUI: Texto fijo del pos-it -->
+              <div class="sticky-content">
+                <strong>1 de diciembre:</strong>
+                <p>Aquí va el texto fijo del pos-it que puedes cambiar en script.js (ver comentarios).</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PAGINA 2: Texto largo con paginador interno -->
+          <article class="page" data-index="1">
+            <div class="title-page-1">
+              <h2>Feliz 13 meses mi amor 💕</h2>
+            </div>
+            <div class="inner-pages" id="inner-1">
+              <!-- inner page 1 -->
+              <div class="inner-page active">
+                <p><!-- EDITA AQUI: Contenido inicial (puedes reemplazar html) -->
+Y buenooo, tristemente no estamos como quisiéramos. Han sido días de esos donde nos cuestionamos cosas, pensamos demasiado y nos sentimos así… un poco desmotivados tal vez, pero sigo sin agachar la cabeza.<br><br>
+
+Quiero que sepas que te amo muchooo, te amooo mucho, mi princesitaa, mi amorrr, mi vidaaa 💗
+Nadie dijo que sería fácil; siempre hemos sabido que llegarán días donde estaremos así y nos cuestionaremos ciertas cosas, pero sin soltarnos de la mano. <br><br>Siempre quiero estar agarrado de tu mano, sin importar qué.<br>...
+                </p>
+              </div>
+              <!-- inner page 2 -->
+              <div class="inner-page">
+                <p>Hoy cumplimos 13 meses, mi amor. No podemos decir que han sido 13 meses solo de risas, besos y abrazos, pero sí que hemos aprendido bastante. Nos falta mucho por recorrer, por aprender, por soltar y por hacer. Quiero que Dios nos ayude y que logremos todo juntos.
+Quiero que seas tú a quien le comparta mis logros, y quiero ser yo a quien le compartas los tuyos; que cumplamos nuestras metas juntos, con la bendición de Dios, y de la mano de Él caminar juntos.<br><br>Que nos dé la sabiduría para hacer las cosas bien y que siempre nos proteja: a nosotros, a nuestra relación y a nuestras familias.<br><br><br><br>
+                </p>
+              </div>
+              <div class="inner-nav">
+                <button class="btn small prev-inner">Atrás</button>
+                <button class="btn small next-inner">Siguiente</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PAGINA 3: Texto largo similar -->
+          <article class="page" data-index="2">
+            <div class="inner-pages" id="inner-2">
+              <div class="inner-page active">
+                <p>
+                  Con el paso del tiempo, me he dado cuenta de varias cosas. Tú me has ayudado a darme cuenta de muchos pensamientos y acciones, y me has ayudado —y me ayudas— a cambiar. Muchas veces soy terco o necio, y sí, es verdad: muchas veces no pienso, solo me dejo llevar por el miedo al responderte y no pienso más allá.<br><br>
+
+No te imaginas lo especial que eres para mí, lo agradecido que estoy contigo, lo mucho que te amo y lo mucho que deseo que se nos dé todo lo que hemos planeado a futuro.<br>...
+                </p>
+              </div>
+              <div class="inner-page">
+                <p>
+                  <b>03/08/2007</b><br><br>
+No es solo llenarnos de palabras, también tenemos que actuar. No estamos solos, estamos con Dios, pero ambos tenemos que poner de nuestra parte. Muchas veces ya nos hemos equivocado y ya nos hemos dado cuenta de muchas cosas; no caigamos en el mismo hueco, en el mismo problema, en la misma cuerda floja.</p>
+              </div>
+              <div class="inner-nav">
+                <button class="btn small prev-inner">Atrás</button>
+                <button class="btn small next-inner">Siguiente</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PAGINA 4: Texto largo similar -->
+          <article class="page" data-index="3">
+            <div class="inner-pages" id="inner-3">
+              <div class="inner-page active">
+                <p>También quiero aprovechar para decirte que estoy muy orgulloso de ti. Tal vez no lo has notado, pero has hecho mucho y has demostrado muchísimo las ganas que tienes de superarte y de ayudar a tu mami y a tu familia, como me lo has dicho.<br><br>
+<br><b>01/11/2024</b>
+<br><br>Estoy muy orgulloso de ti, mi niña. Sé que a veces tus dudas, miedos y vergüenzas como que te frenan, y es normal, mi amor, pero siempre estará tu familia y estaré yo —si me lo permites— para empujarte y hacerte saber que estás bien.<br><br>
+
+Sé que llegarás muy lejos, demasiado. Tu familia está contigo y, sobre todo, Dios.<br>...
+                </p>
+              </div>
+              <div class="inner-page">
+                <p>
+Eres muy valiente, muy capaz, muy alegre, muy fuerte, muy inteligente y muy guapaaa 😽😽💖<br><br>
+
+Y sé que lograrás lo que te propongas, mi amor. Sigue así y métele más ganas; lo estás haciendo súper bien y lo lograrás. ❤️
+                </p>
+                <p align="right"><br><b>- "Con amor, Joao Roche"</b></p>
+              </div>
+              <div class="inner-nav">
+                <button class="btn small prev-inner">Atrás</button>
+                <button class="btn small next-inner">Siguiente</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PAGINA 5: Álbum con desbloqueos -->
+          <article class="page" data-index="4">
+            <h2>Álbum</h2>
+            <div class="album-wrap">
+
+              <!-- ALBUM 1 (por defecto visible) -->
+              <div class="album" id="album-1" data-album="1">
+                <h3>Album 1</h3>
+                <div class="thumbs">
+                  <img src="FOTOS/imagen1.jpg" alt="img1" />
+                  <img src="FOTOS/imagen2.jpg" alt="img2" />
+                  <img src="FOTOS/imagen3.jpg" alt="img3" />
+                  <!-- videos del album 1 (miniatura con overlay) -->
+                  <div class="video-thumb" data-src="VIDEOS/video1.mp4">
+                    <video muted preload="metadata">
+                      <source src="VIDEOS/video1.mp4" type="video/mp4"/>
+                    </video>
+                    <span class="play-overlay">▶</span>
+                  </div>
+                  <div class="video-thumb" data-src="VIDEOS/video2.mp4">
+                    <video muted preload="metadata">
+                      <source src="VIDEOS/video2.mp4" type="video/mp4"/>
+                    </video>
+                    <span class="play-overlay">▶</span>
+                  </div>
+                </div>
+                <div class="album-actions">
+                  <button class="btn" id="unlock-2">Unlock Album 2</button>
+                </div>
+              </div>
+
+              <!-- ALBUM 2 (desbloqueable) -->
+              <div class="album hidden" id="album-2" data-album="2">
+                <h3>Album 2</h3>
+                <div class="thumbs">
+                  <img src="FOTOS/imagen4.jpg" alt="img4" />
+                  <img src="FOTOS/imagen5.jpg" alt="img5" />
+                  <img src="FOTOS/imagen6.jpg" alt="img6" />
+                  <div class="video-thumb" data-src="VIDEOS/video3.mp4">
+                    <video muted preload="metadata">
+                      <source src="VIDEOS/video3.mp4" type="video/mp4"/>
+                    </video>
+                    <span class="play-overlay">▶</span>
+                  </div>
+                  <div class="video-thumb" data-src="VIDEOS/video4.mp4">
+                    <video muted preload="metadata">
+                      <source src="VIDEOS/video4.mp4" type="video/mp4"/>
+                    </video>
+                    <span class="play-overlay">▶</span>
+                  </div>
+                </div>
+                <div class="album-actions">
+                  <button class="btn" id="back-1">Back Last Album</button>
+                  <button class="btn" id="unlock-3">Unlock Album 3</button>
+                </div>
+              </div>
+
+              <!-- ALBUM 3 (final: sólo el video-especial5.mp4) -->
+              <div class="album hidden album-special" id="album-3" data-album="3">
+                <div class="album-flower">
+                  <img src="DECOR/flor morada.webp" alt="Flor morada" />
+                </div>
+                <div class="thumbs single">
+                  <!-- mostramos video-especial5.mp4 como única "foto" -->
+                  <div class="video-full" data-src="VIDEOS/video-especial5.mp4">
+                    <video controls preload="metadata">
+                      <source src="VIDEOS/video-especial5.mp4" type="video/mp4"/>
+                    </video>
+                  </div>
+                </div>
+
+                <div class="album-message">
+                  <p>
+    Feliz 13 meses, mi amor. Espero de todo corazón que podamos seguir
+    compartiendo y aprendiendo juntos, que sigamos pasando corajes juntos
+    y nunca nos dejemos. Te amo mucho 💗
+                  </p>
+                  <span class="signature">Att. Joaoa</span>
+                </div>
+                <div class="album-actions">
+                  <button class="btn" id="back-2">Back Last Album</button>
+                </div>
+              </div>
+
+              <!-- INPUTS y pista (se muestran en la misma área) -->
+              <div class="unlock-panel hidden" id="unlock-panel">
+                <button id="hint-btn" class="hint">💡</button>
+                <input id="unlock-code" placeholder="Ingresa código" />
+                <button id="submit-code" class="btn">Entrar</button>
+                <button id="cancel-unlock" class="btn outline">Cancelar</button>
+              </div>
+
+            </div>
+          </article>
+
+        </div> <!-- /pages -->
+
+        <!-- NAVEGACION PRINCIPAL -->
+        <nav class="nav-main">
+          <button id="prevPage" class="btn big">← BACK</button>
+          <div class="page-indicator"><span id="pageNum">1</span> / <span id="totalPages">5</span></div>
+          <button id="nextPage" class="btn big">NEXT →</button>
+        </nav>
+
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal para reproducir videos desde thumbs -->
+  <div id="mediaModal" class="modal hidden">
+    <div class="modal-inner">
+      <button class="close-modal">✕</button>
+      <div class="media-holder"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
